@@ -43,6 +43,6 @@ I’m a builder at heart, currently leading **Team PathBlazers** to push the bou
 ---
 
 ### 📫 Connect with Me:
-[![LinkedIn](https://img.shields.io)](https://linkedin.com)
+[![LinkedIn](https://img.shields.io)](https://www.linkedin.com/in/sanjaith-g-175738280/)
 
 *"The best way to predict the future is to code it—whether it moves on wheels, processes pixels, or executes a trade."* 🚀
