@@ -29,7 +29,7 @@ I’m a builder at heart, currently leading **Team PathBlazers** to push the bou
 - 🤖 **Robotics:** Scaling autonomous navigation from single units to collaborative swarms at iBot.
 - 👁️ **Computer Vision:** Implementing real-time object detection and SLAM for edge robotics.
 - 📊 **Data Science & AI:** Engineering predictive models for non-stationary environments and sensor fusion.
-- 📈 **Quant Domain:** Exploring the mathematics of market microstructures and algorithmic execution.
+- 📈 **Quant:** Exploring the mathematics of market microstructures and algorithmic execution.
 
 ---
 
